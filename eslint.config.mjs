@@ -30,8 +30,7 @@ export default defineConfig(
       ".husky",
       "node_modules",
       "dist",
-      ".vitepress/.vitepress/cache",
-      "CODE_OF_CONDUCT.md"
+      ".vitepress/.vitepress/cache"
     ]
   },
   {
