@@ -28,6 +28,8 @@ export default defineConfig(
     ignores: [
       ".git",
       ".husky",
+      ".vscode",
+      ".idea",
       "node_modules",
       "dist",
       ".vitepress/.vitepress/cache"
